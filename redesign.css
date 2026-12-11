@@ -1532,9 +1532,8 @@ button {
 .footer-inner {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 12px;
+  justify-content: center;
+  text-align: center;
   font-size: 13px;
   color: var(--text-dim);
 }
