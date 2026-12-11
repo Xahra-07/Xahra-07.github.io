@@ -1,1610 +1,624 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fatimah Ismaila (Xahra) — Books & Cards Edition</title>
-  <link rel="icon" type="image/png" href="favicon.png">
-  
-  <!-- Original Fonts: Plus Jakarta Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&display=swap" rel="stylesheet">
-  
-  <style>
-    :root {
-      --navy-base: #010066;
-      --navy-night: #000420;
-      --navy-deep: #000938;
-      --navy-card: rgba(3, 12, 66, 0.78);
-      
-      --gold: #CBA135;
-      --gold-bright: #F5D372;
-      --gold-soft: #FFF2CD;
-      --gold-glow: rgba(203, 161, 53, 0.3);
-      --gold-border: rgba(203, 161, 53, 0.35);
-      
-      --white: #FFFFFF;
-      --text-muted: rgba(255, 255, 255, 0.76);
-      --text-dim: rgba(255, 255, 255, 0.45);
-      --border-subtle: rgba(255, 255, 255, 0.1);
-      
-      --font-main: 'Plus Jakarta Sans', sans-serif;
-      --transition-spring: all 0.55s cubic-bezier(0.2, 0.9, 0.25, 1);
-    }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Fatimah Ismaila (Xahra) — Systems Engineer &amp; Strategic UX Consultant</title>
+  <meta name="description" content="Portfolio of Fatimah Ismaila (Xahra) — Systems Engineer & Strategic UX Consultant bridging Cloud & DevOps, ServiceNow architecture, intelligent AI workflows, and human-centered design." />
+  <meta name="theme-color" content="#000420" />
+  <meta property="og:title" content="Fatimah Ismaila (Xahra) — Systems Engineer &amp; Strategic UX Consultant" />
+  <meta property="og:description" content="I build the function and shape the feel. Cloud &amp; DevOps, ServiceNow architecture, intelligent AI workflows, and strategic UX governance." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://xahra-07.github.io/" />
+  <link rel="icon" type="image/png" href="./favicon.png" />
 
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+  <!-- Fonts: Plus Jakarta Sans (UI/Body) + Instrument Serif (Editorial Accents) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
 
-    body {
-      background-color: var(--navy-night);
-      color: var(--white);
-      font-family: var(--font-main);
-      overflow-x: hidden;
-      line-height: 1.65;
-    }
-
-    .display-font {
-      font-family: 'Plus Jakarta Sans', Impact, 'Arial Narrow', sans-serif;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: -0.04em;
-      line-height: 0.94;
-    }
-
-    /* Ambient Background Layer with Subtle Bookish / Grid Texture */
-    .ambient-bg {
-      position: fixed;
-      inset: 0;
-      background: 
-        radial-gradient(circle at 10% 20%, rgba(203, 161, 53, 0.14) 0%, transparent 45%),
-        radial-gradient(circle at 90% 80%, rgba(1, 0, 102, 0.95) 0%, transparent 60%),
-        radial-gradient(circle at 50% 50%, rgba(3, 12, 66, 0.6) 0%, transparent 100%);
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    .grid-mesh {
-      position: fixed;
-      inset: 0;
-      background-image: radial-gradient(circle, rgba(203, 161, 53, 0.12) 1px, transparent 1.5px);
-      background-size: 32px 32px;
-      pointer-events: none;
-      opacity: 0.65;
-      z-index: 1;
-    }
-
-    .container {
-      max-width: 1360px;
-      margin: 0 auto;
-      padding: 0 36px;
-      position: relative;
-      z-index: 10;
-    }
-
-    /* Navigation */
-    nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 24px 0;
-      border-bottom: 1px solid var(--border-subtle);
-      position: relative;
-    }
-    .brand-mark {
-      display: inline-flex;
-      align-items: center;
-      text-decoration: none;
-    }
-    .brand-logo-img {
-      height: 38px;
-      width: auto;
-      object-fit: contain;
-      transition: var(--transition-spring);
-      filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.4));
-    }
-    .brand-logo-img:hover {
-      transform: scale(1.06);
-      filter: drop-shadow(0 0 14px rgba(203, 161, 53, 0.5));
-    }
-    .nav-links {
-      display: flex;
-      gap: 32px;
-      list-style: none;
-      font-size: 14px;
-      font-weight: 600;
-    }
-    .nav-links a {
-      color: var(--text-muted);
-      text-decoration: none;
-      transition: color 0.3s;
-    }
-    .nav-links a:hover { color: var(--gold-bright); }
-
-    .nav-actions-desktop {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-    }
-
-    .btn-contact {
-      background: var(--gold);
-      color: var(--navy-night);
-      font-weight: 700;
-      font-size: 13px;
-      padding: 10px 22px;
-      border-radius: 40px;
-      text-decoration: none;
-      transition: var(--transition-spring);
-      border: 1px solid var(--gold);
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .btn-contact:hover {
-      background: var(--white);
-      border-color: var(--white);
-      box-shadow: 0 0 25px rgba(255, 255, 255, 0.4);
-      transform: translateY(-2px);
-    }
-
-    /* Mobile Hamburger Trigger (Hidden on Desktop) */
-    .mobile-nav-toggle {
-      display: none;
-      background: rgba(203, 161, 53, 0.12);
-      border: 1px solid var(--gold-border);
-      border-radius: 12px;
-      width: 44px;
-      height: 44px;
-      padding: 0;
-      cursor: pointer;
-      align-items: center;
-      justify-content: center;
-      color: var(--gold-bright);
-      transition: var(--transition-spring);
-      z-index: 1002;
-    }
-    .mobile-nav-toggle:hover {
-      background: rgba(203, 161, 53, 0.22);
-      border-color: var(--gold);
-    }
-    .hamburger-icon {
-      width: 22px;
-      height: 16px;
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .hamburger-icon span {
-      display: block;
-      width: 100%;
-      height: 2px;
-      background-color: currentColor;
-      border-radius: 2px;
-      transition: all 0.3s ease;
-    }
-
-    /* Mobile Popup Modal Menu (Modern Material Maximalist Drawer/Popup) */
-    .mobile-menu-overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 4, 32, 0.8);
-      backdrop-filter: blur(12px);
-      z-index: 1000;
-      opacity: 0;
-      visibility: hidden;
-      transition: opacity 0.4s ease, visibility 0.4s;
-    }
-    .mobile-menu-overlay.active {
-      opacity: 1;
-      visibility: visible;
-    }
-
-    .mobile-popup-card {
-      position: fixed;
-      top: 90px;
-      left: 20px;
-      right: 20px;
-      background: linear-gradient(160deg, #020b40 0%, #010424 100%);
-      border: 2px solid var(--gold);
-      border-radius: 24px;
-      padding: 36px 28px;
-      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8), 0 0 35px var(--gold-glow);
-      z-index: 1001;
-      transform: translateY(-20px) scale(0.95);
-      opacity: 0;
-      visibility: hidden;
-      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-      display: flex;
-      flex-direction: column;
-      gap: 24px;
-    }
-    .mobile-menu-overlay.active + .mobile-popup-card,
-    .mobile-popup-card.active {
-      transform: translateY(0) scale(1);
-      opacity: 1;
-      visibility: visible;
-    }
-
-    .mobile-links {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-    .mobile-links a {
-      font-size: 18px;
-      font-weight: 700;
-      color: var(--white);
-      text-decoration: none;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 12px 16px;
-      border-radius: 12px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      transition: all 0.2s;
-    }
-    .mobile-links a:hover, .mobile-links a:active {
-      background: rgba(203, 161, 53, 0.15);
-      border-color: var(--gold);
-      color: var(--gold-bright);
-    }
-    .mobile-links a span.arr {
-      color: var(--gold);
-      font-size: 16px;
-    }
-
-    /* Hero */
-    .hero {
-      padding: 70px 0 90px;
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 60px;
-      align-items: center;
-    }
-    .hero-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 6px 16px;
-      border-radius: 30px;
-      background: rgba(203, 161, 53, 0.12);
-      border: 1px solid var(--gold-border);
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--gold-bright);
-      margin-bottom: 22px;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-    }
-    .hero-title {
-      font-size: clamp(48px, 6vw, 82px);
-      margin-bottom: 24px;
-    }
-    .gold-foil {
-      color: var(--gold);
-      background: linear-gradient(135deg, #FFF2CD 0%, #CBA135 55%, #A88120 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .hero-summary {
-      font-size: 18px;
-      color: var(--text-muted);
-      margin-bottom: 32px;
-      max-width: 580px;
-      line-height: 1.7;
-    }
-    .hero-actions {
-      display: flex;
-      gap: 16px;
-      align-items: center;
-      margin-bottom: 36px;
-      flex-wrap: wrap;
-    }
-    .btn-outline {
-      border: 1px solid var(--gold-border);
-      background: rgba(203, 161, 53, 0.08);
-      color: var(--white);
-      padding: 10px 22px;
-      border-radius: 40px;
-      font-size: 14px;
-      font-weight: 600;
-      text-decoration: none;
-      transition: var(--transition-spring);
-    }
-    .btn-outline:hover {
-      border-color: var(--gold);
-      background: rgba(203, 161, 53, 0.2);
-    }
-
-    .hero-metrics {
-      display: flex;
-      gap: 36px;
-      padding-top: 24px;
-      border-top: 1px solid var(--border-subtle);
-    }
-    .metric-val {
-      font-size: 28px;
-      font-weight: 800;
-      color: var(--gold-bright);
-    }
-    .metric-label {
-      font-size: 12px;
-      color: var(--text-dim);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    /* ── BOOK-CARD HYBRID HERO STACK (SPINE + TACTILE COVER) ── */
-    .deck-viewport {
-      position: relative;
-      height: 520px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      perspective: 1400px;
-    }
-    .book-card {
-      position: absolute;
-      width: 375px;
-      min-height: 385px;
-      border-radius: 20px 26px 26px 20px; /* Book cover rounded edge */
-      padding: 32px 30px 32px 42px; /* Extra left padding for the book spine crease */
-      box-shadow: 
-        -4px 0 15px rgba(0, 0, 0, 0.5), /* Spine shadow */
-        0 25px 60px rgba(0, 0, 0, 0.7);
-      transition: all 0.6s cubic-bezier(0.2, 0.9, 0.25, 1);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      cursor: pointer;
-      backdrop-filter: blur(18px);
-      user-select: none;
-    }
-
-    /* Tactile Book Spine Crease on Left Edge */
-    .book-card::before {
-      content: '';
-      position: absolute;
-      left: 14px;
-      top: 12px;
-      bottom: 12px;
-      width: 2px;
-      background: linear-gradient(to bottom, transparent, rgba(203, 161, 53, 0.5), transparent);
-      opacity: 0.75;
-      border-radius: 2px;
-    }
-    /* Gilded Page Edge Effect on Right Edge */
-    .book-card::after {
-      content: '';
-      position: absolute;
-      right: 0;
-      top: 16px;
-      bottom: 16px;
-      width: 4px;
-      background: repeating-linear-gradient(to bottom, rgba(203, 161, 53, 0.4) 0px, rgba(203, 161, 53, 0.4) 2px, transparent 2px, transparent 4px);
-      border-radius: 0 4px 4px 0;
-      opacity: 0.5;
-    }
-
-    /* Normal stacked state */
-    .card-systems {
-      background: linear-gradient(145deg, #010066 0%, #020729 100%);
-      border: 2px solid var(--gold);
-      transform: rotate(-7deg) translateY(-25px);
-      z-index: 1;
-    }
-    .card-servicenow {
-      background: linear-gradient(145deg, #091754 0%, #010066 100%);
-      border: 2px solid rgba(255, 255, 255, 0.35);
-      transform: rotate(4deg) translateY(5px);
-      z-index: 2;
-    }
-    .card-ux {
-      background: linear-gradient(145deg, #CBA135 0%, #947118 100%);
-      color: #000424;
-      border: 2.5px solid #FFFFFF;
-      transform: rotate(-1deg) translateY(35px);
-      z-index: 3;
-    }
-
-    /* ULTRA WIDE-SPREAD FAN-OUT: Full text & badge visibility */
-    .deck-viewport:hover .card-systems {
-      transform: rotate(-16deg) translate(-210px, -50px) scale(0.96);
-      border-color: #FFFFFF;
-      box-shadow: 0 30px 70px rgba(1, 0, 102, 0.9);
-      z-index: 10;
-    }
-    .deck-viewport:hover .card-servicenow {
-      transform: rotate(16deg) translate(210px, -20px) scale(0.96);
-      border-color: var(--gold-bright);
-      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.8);
-      z-index: 11;
-    }
-    .deck-viewport:hover .card-ux {
-      transform: rotate(0deg) translateY(75px) scale(1.02);
-      box-shadow: 0 40px 90px rgba(203, 161, 53, 0.35);
-      z-index: 12;
-    }
-
-    /* Individual Card Hover Elevation */
-    .deck-viewport .book-card:hover {
-      z-index: 30 !important;
-      transform: scale(1.08) translateY(0) rotate(0deg) !important;
-      box-shadow: 0 35px 85px rgba(203, 161, 53, 0.3) !important;
-    }
-
-    .card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .card-category {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      opacity: 0.85;
-    }
-    .card-seal {
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.18);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 12px;
-      border: 1px solid rgba(255, 255, 255, 0.3);
-    }
-    .card-title {
-      font-size: 26px;
-      margin: 14px 0 10px;
-    }
-    .card-meta {
-      font-size: 13.5px;
-      line-height: 1.55;
-      opacity: 0.9;
-    }
-    .card-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 14px;
-    }
-    .volume-annotation {
-      font-size: 11px;
-      font-style: italic;
-      color: var(--gold-bright);
-      opacity: 0.85;
-      display: block;
-      margin-bottom: 4px;
-      letter-spacing: 0.02em;
-    }
-    .card-mini-tag {
-      font-size: 10.5px;
-      padding: 3px 8px;
-      border-radius: 4px;
-      background: rgba(0, 0, 0, 0.25);
-      font-weight: 600;
-    }
-
-    /* ── SECTION COMMON STYLING ── */
-    .section {
-      padding: 85px 0;
-      border-top: 1px solid var(--border-subtle);
-    }
-    .section-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      margin-bottom: 48px;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-    .section-tag {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--gold-bright);
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      margin-bottom: 8px;
-    }
-    .section-title {
-      font-size: clamp(34px, 4.5vw, 52px);
-    }
-
-    /* ── TACTILE BOOK-CARD GRID WITH SPACIOUS HEADROOM & RIBBON BOOKMARKS ── */
-    .book-shelf-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 32px;
-    }
-    .book-volume-card {
-      background: var(--navy-card);
-      border: 1.5px solid var(--gold-border);
-      border-radius: 22px 28px 28px 22px; /* Book cover profile */
-      padding: 36px 30px 32px 38px;
-      backdrop-filter: blur(16px);
-      transition: var(--transition-spring);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      position: relative;
-      overflow: hidden;
-      cursor: pointer;
-      box-shadow: -3px 0 12px rgba(0, 0, 0, 0.4), 0 15px 35px rgba(0, 0, 0, 0.5);
-    }
-    /* Left Spine Accent */
-    .book-volume-card::before {
-      content: '';
-      position: absolute;
-      left: 14px;
-      top: 14px;
-      bottom: 14px;
-      width: 2px;
-      background: linear-gradient(to bottom, transparent, var(--gold), transparent);
-      opacity: 0.5;
-    }
-    /* Ribbon Bookmark on Top Right */
-    .ribbon-bookmark {
-      position: absolute;
-      top: 0;
-      right: 28px;
-      width: 14px;
-      height: 28px;
-      background: var(--gold);
-      clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 75%, 0 100%);
-      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
-      transition: height 0.3s ease;
-    }
-    .book-volume-card:hover .ribbon-bookmark {
-      height: 38px;
-      background: var(--gold-bright);
-    }
-
-    /* Book-Stack Angled Resting State */
-    .book-volume-card:nth-child(1) { transform: rotate(-1.5deg); }
-    .book-volume-card:nth-child(2) { transform: rotate(1.2deg); }
-    .book-volume-card:nth-child(3) { transform: rotate(-1deg); }
-    .book-volume-card:nth-child(4) { transform: rotate(1.5deg); }
-    .book-volume-card:nth-child(5) { transform: rotate(-1.2deg); }
-    .book-volume-card:nth-child(6) { transform: rotate(1deg); }
-
-    .book-volume-card:hover {
-      transform: translateY(-10px) rotate(0deg) scale(1.02);
-      border-color: var(--gold);
-      box-shadow: 0 25px 50px rgba(203, 161, 53, 0.22);
-    }
-
-    /* FIXED BADGE HEADROOM & FIT: Clean breathing room from title, no stretching */
-    .card-badge-pill {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--gold-bright);
-      background: rgba(203, 161, 53, 0.15);
-      border: 1px solid var(--gold-border);
-      padding: 5px 14px;
-      border-radius: 20px;
-      display: inline-flex;
-      align-self: flex-start;
-      width: fit-content;
-      max-width: fit-content;
-      margin-bottom: 20px;
-      letter-spacing: 0.05em;
-    }
-    .book-volume-card h3 {
-      font-size: 26px;
-      margin-bottom: 12px;
-      line-height: 1.05;
-    }
-    .book-volume-card p {
-      color: var(--text-muted);
-      font-size: 14.5px;
-      margin-bottom: 20px;
-      line-height: 1.6;
-    }
-    .pills-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      border-top: 1px solid var(--border-subtle);
-      padding-top: 16px;
-    }
-    .pill {
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--white);
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      padding: 5px 12px;
-      border-radius: 14px;
-      transition: var(--transition-spring);
-    }
-    .pill:hover {
-      background: rgba(203, 161, 53, 0.2);
-      border-color: var(--gold);
-      color: var(--gold-bright);
-    }
-
-    /* ── FEATURED PROJECTS: BOOK VOLUME SPLIT ── */
-    .featured-grid {
-      display: grid;
-      grid-template-columns: 1.3fr 0.7fr;
-      gap: 28px;
-      margin-bottom: 28px;
-    }
-    .featured-volume {
-      background: linear-gradient(135deg, rgba(1, 0, 102, 0.7) 0%, rgba(4, 14, 79, 0.92) 100%);
-      border: 2px solid var(--gold);
-      border-radius: 24px 30px 30px 24px;
-      padding: 40px 38px 36px 44px;
-      backdrop-filter: blur(16px);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      position: relative;
-      overflow: hidden;
-      transition: var(--transition-spring);
-      box-shadow: -4px 0 15px rgba(0, 0, 0, 0.5), 0 20px 45px rgba(0, 0, 0, 0.6);
-    }
-    .featured-volume::before {
-      content: '';
-      position: absolute;
-      left: 14px;
-      top: 16px;
-      bottom: 16px;
-      width: 2px;
-      background: linear-gradient(to bottom, transparent, var(--gold), transparent);
-      opacity: 0.6;
-    }
-    .featured-volume:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 25px 55px rgba(203, 161, 53, 0.22);
-    }
-
-    /* ── EXPERIENCE TIMELINE (FOLIO / CHRONICLES) ── */
-    .experience-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 22px;
-    }
-    .folio-card {
-      background: var(--navy-card);
-      border: 1.5px solid var(--border-subtle);
-      border-radius: 18px 24px 24px 18px;
-      padding: 30px 30px 30px 38px;
-      position: relative;
-      transition: var(--transition-spring);
-      box-shadow: -3px 0 10px rgba(0, 0, 0, 0.4);
-    }
-    .folio-card::before {
-      content: '';
-      position: absolute;
-      left: 12px;
-      top: 14px;
-      bottom: 14px;
-      width: 2px;
-      background: linear-gradient(to bottom, transparent, var(--gold-border), transparent);
-    }
-    .folio-card:hover {
-      border-color: var(--gold-border);
-      transform: translateX(8px);
-      box-shadow: 0 15px 35px rgba(203, 161, 53, 0.15);
-    }
-    .exp-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 12px;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-    .exp-role {
-      font-size: 22px;
-      color: var(--white);
-    }
-    .exp-company {
-      color: var(--gold-bright);
-      font-weight: 600;
-      font-size: 15px;
-    }
-    .exp-period {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--text-dim);
-      background: rgba(255, 255, 255, 0.05);
-      padding: 4px 12px;
-      border-radius: 20px;
-    }
-    .exp-bullets {
-      list-style: none;
-      margin-top: 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .exp-bullets li {
-      font-size: 14.5px;
-      color: var(--text-muted);
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      line-height: 1.6;
-    }
-    .exp-bullets li::before {
-      content: '✦';
-      color: var(--gold);
-      font-size: 11px;
-      margin-top: 4px;
-    }
-
-    /* ── ACTIVE LABS (SABI & BUILD) ── */
-    .labs-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 28px;
-    }
-    .lab-volume {
-      background: var(--navy-card);
-      border: 1.5px solid var(--gold-border);
-      border-radius: 22px 28px 28px 22px;
-      padding: 38px 32px 34px 40px;
-      position: relative;
-      transition: var(--transition-spring);
-    }
-    .lab-volume::before {
-      content: '';
-      position: absolute;
-      left: 14px;
-      top: 16px;
-      bottom: 16px;
-      width: 2px;
-      background: linear-gradient(to bottom, transparent, var(--gold), transparent);
-      opacity: 0.6;
-    }
-    .lab-volume:hover {
-      border-color: var(--gold);
-      box-shadow: 0 20px 45px var(--gold-glow);
-      transform: translateY(-6px);
-    }
-    .lab-tag {
-      font-size: 10.5px;
-      letter-spacing: 0.12em;
-      color: var(--gold-bright);
-      text-transform: uppercase;
-      font-weight: 700;
-      margin-bottom: 12px;
-    }
-    .lab-title {
-      font-size: 32px;
-      margin-bottom: 6px;
-    }
-    .lab-slogan {
-      font-size: 13.5px;
-      color: var(--gold-soft);
-      font-style: italic;
-      margin-bottom: 16px;
-    }
-    .lab-desc {
-      color: var(--text-muted);
-      font-size: 14.5px;
-      line-height: 1.65;
-    }
-
-    /* ── CREDENTIALS & ACADEMIC BASE ── */
-    .creds-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-    }
-    .cred-tome {
-      background: rgba(3, 12, 66, 0.6);
-      border: 1px solid var(--border-subtle);
-      border-radius: 16px 20px 20px 16px;
-      padding: 22px 18px 20px 24px;
-      position: relative;
-      transition: var(--transition-spring);
-    }
-    .cred-tome::before {
-      content: '';
-      position: absolute;
-      left: 8px;
-      top: 10px;
-      bottom: 10px;
-      width: 2px;
-      background: var(--gold-border);
-    }
-    .cred-tome:hover {
-      border-color: var(--gold);
-      background: rgba(203, 161, 53, 0.1);
-      transform: translateY(-3px);
-    }
-    .cred-title {
-      font-size: 13.5px;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-    .cred-issuer {
-      font-size: 11.5px;
-      color: var(--gold-bright);
-      font-weight: 600;
-    }
-
-    /* CTA Banner */
-    .cta-banner {
-      background: linear-gradient(135deg, #010066 0%, #CBA135 170%);
-      border: 2px solid var(--gold);
-      border-radius: 32px;
-      padding: 65px 44px;
-      text-align: center;
-      margin: 40px 0 80px;
-      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.7);
-    }
-    .cta-banner h2 {
-      font-size: clamp(34px, 4.5vw, 56px);
-      margin-bottom: 16px;
-    }
-    .cta-banner p {
-      max-width: 600px;
-      margin: 0 auto 32px;
-      font-size: 17.5px;
-      color: rgba(255, 255, 255, 0.9);
-    }
-    .btn-cta-white {
-      background: var(--white);
-      color: var(--navy-night);
-      font-weight: 800;
-      font-size: 15px;
-      padding: 15px 36px;
-      border-radius: 40px;
-      text-decoration: none;
-      display: inline-block;
-      transition: var(--transition-spring);
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-    }
-    .btn-cta-white:hover {
-      background: var(--gold);
-      color: var(--white);
-      transform: scale(1.04);
-      box-shadow: 0 15px 40px rgba(203, 161, 53, 0.4);
-    }
-
-    /* Footer */
-    footer {
-      border-top: 1px solid var(--border-subtle);
-      padding: 40px 0 60px;
-      text-align: center;
-      font-size: 12.5px;
-      color: var(--text-dim);
-    }
-    .footer-links {
-      display: flex;
-      justify-content: center;
-      gap: 24px;
-      margin-bottom: 18px;
-    }
-    .footer-links a {
-      color: var(--gold-bright);
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    @media (max-width: 1100px) {
-      .hero { grid-template-columns: 1fr; }
-      .book-shelf-grid { grid-template-columns: 1fr; }
-      .featured-grid { grid-template-columns: 1fr; }
-      .labs-grid { grid-template-columns: 1fr; }
-      .creds-grid { grid-template-columns: repeat(2, 1fr); }
-      .deck-viewport { height: 460px; }
-      .book-card { width: 325px; min-height: 350px; }
-      .deck-viewport:hover .card-systems { transform: rotate(-10deg) translate(-80px, -35px) scale(0.96); }
-      .deck-viewport:hover .card-servicenow { transform: rotate(10deg) translate(80px, -15px) scale(0.96); }
-      .deck-viewport:hover .card-ux { transform: rotate(0deg) translateY(45px) scale(1.02); }
-    }
-
-    /* Mobile specific rules: strictly <= 860px */
-    @media (max-width: 860px) {
-      .nav-links, .nav-actions-desktop {
-        display: none !important;
-      }
-      .mobile-nav-toggle {
-        display: inline-flex !important;
-      }
-      .container {
-        padding: 0 20px;
-      }
-      .hero-title {
-        font-size: clamp(38px, 9vw, 56px);
-      }
-      .hero-metrics {
-        flex-direction: column;
-        gap: 16px;
-      }
-      .deck-viewport {
-        height: 400px;
-      }
-      .book-card {
-        width: 290px;
-        min-height: 330px;
-        padding: 24px 20px 24px 30px;
-      }
-      .deck-viewport:hover .card-systems { transform: rotate(-8deg) translate(-35px, -20px) scale(0.95); }
-      .deck-viewport:hover .card-servicenow { transform: rotate(8deg) translate(35px, -10px) scale(0.95); }
-      .deck-viewport:hover .card-ux { transform: rotate(0deg) translateY(35px) scale(1); }
-      .creds-grid { grid-template-columns: 1fr; }
-      .featured-volume { padding: 30px 24px; }
-    }
-  </style>
+  <link rel="stylesheet" href="./redesign.css" />
 </head>
 <body>
+  <!-- Subtle ambient backdrop & editorial grain -->
+  <div class="ambient-layer" aria-hidden="true"></div>
+  <div class="grain-layer" aria-hidden="true"></div>
 
-  <div class="ambient-bg"></div>
-  <div class="grid-mesh"></div>
-
-  <div class="container">
-
-    <!-- Nav Header -->
-    <nav>
-      <a href="#" class="brand-mark">
-        <img src="logo-dark.png" alt="Xahra Logo" class="brand-logo-img">
+  <!-- Top Navigation -->
+  <header class="site-nav" id="siteNav">
+    <div class="nav-progress" id="navProgress" aria-hidden="true"></div>
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Xahra Home">
+        <img src="./logo-dark.png" alt="Xahra" class="brand-logo" />
+        <span class="brand-edition">Living Edition</span>
       </a>
-      
-      <!-- Desktop Nav Links -->
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#disciplines">What I Do</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#credentials">Education</a></li>
-      </ul>
-      
-      <div class="nav-actions-desktop">
-        <a href="mailto:fatimahismaila12@gmail.com" class="btn-contact">
-          <span>Get in Touch</span>
-          <span>→</span>
-        </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#projects">Archive</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#experience">Experience</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#labs">Labs</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-gold btn-sm">Get in Touch <span aria-hidden="true">&rarr;</span></a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="mobile-drawer-inner">
+        <a href="#projects" class="drawer-link">Archive &amp; Projects</a>
+        <a href="#capabilities" class="drawer-link">Capabilities</a>
+        <a href="#experience" class="drawer-link">Experience</a>
+        <a href="#credentials" class="drawer-link">Education &amp; Certs</a>
+        <a href="#labs" class="drawer-link">Active Labs</a>
+        <a href="#contact" class="btn btn-gold drawer-cta">Get in Touch &rarr;</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =====================================================
+         HERO: Editorial Positioning + Interactive 3D Volumes
+         ===================================================== -->
+    <section class="hero" aria-label="Introduction">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill reveal" style="--d:0ms">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Systems Engineer &amp; Strategic UX Consultant
+          </div>
+
+          <h1 class="hero-title reveal" style="--d:90ms">
+            I build the <em class="serif-accent">function</em><br />
+            and shape the <em class="serif-accent">feel</em>.
+          </h1>
+
+          <p class="hero-bio reveal" style="--d:170ms">
+            I’m <strong>Fatimah Ismaila (Xahra)</strong> — bridging cloud infrastructure, ServiceNow architecture, intelligent AI automation, and human-centered design governance so complex systems work effortlessly for the people who use them.
+          </p>
+
+          <div class="hero-ctas reveal" style="--d:240ms">
+            <a href="#projects" class="btn btn-gold">Explore the Archive <span aria-hidden="true">&darr;</span></a>
+            <a href="#experience" class="btn btn-outline">Career Chronicles</a>
+          </div>
+
+          <dl class="hero-metrics reveal" style="--d:310ms" aria-label="Key career impact metrics">
+            <div class="metric-item">
+              <dt>Workload Reduction</dt>
+              <dd>30%</dd>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <dt>Buy-In Acceleration</dt>
+              <dd>40%</dd>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <dt>Platform Uptime</dt>
+              <dd>99%</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Interactive 3D Hardcover Volumes (Folio Room / Folio Wave inspired) -->
+        <div class="hero-stage-wrap reveal" style="--d:200ms">
+          <div class="stage-hint">
+            <span>Three Core Volumes</span>
+            <span class="hint-sep" aria-hidden="true">&middot;</span>
+            <span>Hover to wave &middot; Click any book to open</span>
+          </div>
+
+          <div class="hero-books-stage" id="heroBooksStage" role="group" aria-label="Three core discipline volumes">
+            <!-- Rendered & animated in 3D by app.js -->
+          </div>
+
+          <div class="hero-book-caption" id="heroBookCaption" aria-live="polite">
+            <span class="hbc-vol">VOL. I &mdash; UNDER THE HOOD</span>
+            <span class="hbc-note">Click any volume to inspect its scope or jump to related work.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         § 01 · ARCHIVE: Interactive 3D Spine-to-Cover Shelf
+         ===================================================== -->
+    <section class="section archive-section" id="projects" aria-label="Featured Projects and Active Labs Archive">
+      <div class="container">
+        <div class="section-head archive-head">
+          <div>
+            <p class="section-num">&sect; 01 &middot; Blueprints &amp; Editions</p>
+            <h2 class="section-title">Selected Work <em class="serif-accent">Archive</em></h2>
+            <p class="section-sub">
+              Hover left or right to glide through the shelf, or click any spine to turn it out in 3D. Click the active cover to open the full editorial sheet.
+            </p>
+          </div>
+
+          <div class="archive-controls">
+            <div class="filter-pills" id="archiveFilters" role="tablist" aria-label="Filter projects by category">
+              <button type="button" class="pill active" data-cat="all" role="tab" aria-selected="true">All <span>8</span></button>
+              <button type="button" class="pill" data-cat="servicenow" role="tab" aria-selected="false">ServiceNow</button>
+              <button type="button" class="pill" data-cat="ai" role="tab" aria-selected="false">AI &amp; Auto</button>
+              <button type="button" class="pill" data-cat="iot" role="tab" aria-selected="false">IoT</button>
+              <button type="button" class="pill" data-cat="ux" role="tab" aria-selected="false">UX &amp; Labs</button>
+            </div>
+
+            <div class="view-toggle" role="group" aria-label="Archive view mode">
+              <button type="button" class="vt-btn active" id="btnViewShelf" aria-pressed="true">3D Shelf</button>
+              <button type="button" class="vt-btn" id="btnViewGrid" aria-pressed="false">Grid</button>
+            </div>
+          </div>
+        </div>
       </div>
 
-      <!-- Mobile Hamburger Button (Visible only on mobile <= 860px) -->
-      <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Open Navigation Menu">
-        <div class="hamburger-icon">
-          <span class="bar-top"></span>
-          <span class="bar-mid"></span>
-          <span class="bar-bot"></span>
+      <!-- 3D Curved Shelf View (Leon Vasari inspired) -->
+      <div class="shelf-shell" id="shelfShell">
+        <div class="shelf-floor-shadow" aria-hidden="true"></div>
+
+        <div class="shelf-viewport" id="shelfViewport" tabindex="0" aria-label="Interactive 3D project shelf. Hover left or right to browse, or use arrow keys.">
+          <div class="shelf-hover-zone shelf-hover-left" id="shelfHoverLeft" aria-hidden="true"></div>
+          <div class="shelf-hover-zone shelf-hover-right" id="shelfHoverRight" aria-hidden="true"></div>
+          <div class="shelf-stage" id="shelfStage">
+            <!-- 3D Volumes injected by app.js -->
+          </div>
         </div>
+
+        <!-- Active Volume Caption (Mask-slide transitions) -->
+        <div class="shelf-caption-wrap">
+          <div class="shelf-caption" id="shelfCaption" aria-live="polite">
+            <div class="mask-line"><span class="cap-kicker" id="capKicker"></span></div>
+            <div class="mask-line"><h3 class="cap-title" id="capTitle"></h3></div>
+            <div class="mask-line"><p class="cap-summary" id="capSummary"></p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Alternative Scannable Grid View (Folio Room morph inspired) -->
+      <div class="container archive-grid-wrap" id="archiveGridWrap" hidden>
+        <div class="archive-grid" id="archiveGrid">
+          <!-- Cards injected by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         § 02 · CAPABILITIES: Clean Scannable Bento Index
+         ===================================================== -->
+    <section class="section" id="capabilities" aria-label="Core Capabilities">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-num">&sect; 02 &middot; Expertise &amp; Systems</p>
+            <h2 class="section-title">Core <em class="serif-accent">Capabilities</em></h2>
+            <p class="section-sub">
+              Six interconnected disciplines spanning cloud infrastructure, enterprise ITSM, intelligent automation, and strategic UX governance.
+            </p>
+          </div>
+        </div>
+
+        <div class="cap-grid">
+          <article class="cap-card">
+            <div class="cap-top">
+              <span class="cap-index">01</span>
+              <span class="cap-tag">Infrastructure</span>
+            </div>
+            <h3>Cloud &amp; DevOps</h3>
+            <p>High-availability infrastructure and containerized pipelines across Google Cloud, Azure, and Linux with strict network reliability.</p>
+            <ul class="tag-list">
+              <li>Google Cloud (ACE)</li>
+              <li>Docker</li>
+              <li>Linux</li>
+              <li>Network Engineering</li>
+            </ul>
+          </article>
+
+          <article class="cap-card">
+            <div class="cap-top">
+              <span class="cap-index">02</span>
+              <span class="cap-tag">ITSM &amp; Architecture</span>
+            </div>
+            <h3>ServiceNow Administration</h3>
+            <p>Multi-tier enterprise workflows using Flow Designer, Business Rules, and CMDB &amp; CSDM data architectures.</p>
+            <ul class="tag-list">
+              <li>CIS-DF (CMDB &amp; CSDM)</li>
+              <li>CSA &amp; CAD</li>
+              <li>Flow Designer</li>
+              <li>Business Rules</li>
+            </ul>
+          </article>
+
+          <article class="cap-card">
+            <div class="cap-top">
+              <span class="cap-index">03</span>
+              <span class="cap-tag">Advisory</span>
+            </div>
+            <h3>Strategic UX Consulting</h3>
+            <p>High-level user journeys, information architecture schemas, and overarching design governance — strategy without pixel-pushing.</p>
+            <ul class="tag-list">
+              <li>Information Architecture</li>
+              <li>Design Governance</li>
+              <li>Systems Thinking</li>
+              <li>Interaction Design</li>
+            </ul>
+          </article>
+
+          <article class="cap-card">
+            <div class="cap-top">
+              <span class="cap-index">04</span>
+              <span class="cap-tag">Automation</span>
+            </div>
+            <h3>Intelligent Workflows</h3>
+            <p>Custom cross-department process automation and n8n agentic pipelines proven to reduce manual operational workloads by 30%.</p>
+            <ul class="tag-list">
+              <li>n8n Orchestration</li>
+              <li>Process Automation</li>
+              <li>API Integrations</li>
+            </ul>
+          </article>
+
+          <article class="cap-card">
+            <div class="cap-top">
+              <span class="cap-index">05</span>
+              <span class="cap-tag">AI Enablement</span>
+            </div>
+            <h3>AI Tool Adoption</h3>
+            <p>Corporate AI rollout initiatives, practical documentation, and hands-on training transitioning non-technical teams into daily AI users.</p>
+            <ul class="tag-list">
+              <li>AI Adoption</li>
+              <li>Claude &amp; ChatGPT</li>
+              <li>Euka</li>
+              <li>Staff Enablement</li>
+            </ul>
+          </article>
+
+          <article class="cap-card">
+            <div class="cap-top">
+              <span class="cap-index">06</span>
+              <span class="cap-tag">Embedded Hardware</span>
+            </div>
+            <h3>IoT &amp; Hardware Scoping</h3>
+            <p>Programming microcontrollers and PCBs while bridging physical sensor hardware with intuitive software interfaces.</p>
+            <ul class="tag-list">
+              <li>PCB Programming</li>
+              <li>Microcontrollers</li>
+              <li>IoT Solutions</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         § 03 · EXPERIENCE: Chronological Expandable Chronicles
+         ===================================================== -->
+    <section class="section" id="experience" aria-label="Professional Experience">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-num">&sect; 03 &middot; Chronicles &amp; Impact</p>
+            <h2 class="section-title">Professional <em class="serif-accent">Experience</em></h2>
+            <p class="section-sub">
+              Ordered chronologically from present to 2024. Click any role to expand or collapse key deliverables.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-list" id="timelineList">
+          <!-- 1. Present -->
+          <article class="role-card open" data-role>
+            <button type="button" class="role-trigger" aria-expanded="true">
+              <div class="role-meta">
+                <span class="role-period active-badge">Present</span>
+                <div class="role-titles">
+                  <h3>IT Administrator</h3>
+                  <p class="role-org">Sha’s Organic Skincare and MedSpa</p>
+                </div>
+              </div>
+              <div class="role-right">
+                <span class="role-highlight">30% less manual work</span>
+                <span class="role-chevron" aria-hidden="true">+</span>
+              </div>
+            </button>
+            <div class="role-body">
+              <ul class="role-bullets">
+                <li>Engineered and deployed 5+ custom cross-department process automation workflows, achieving a <strong>30% manual workload reduction</strong>.</li>
+                <li>Led AI tool adoption training for 15+ non-technical staff members, turning daily workflows into AI-assisted operations.</li>
+                <li>Configured and maintained organizational access across 3+ AI platforms (Claude, ChatGPT, Euka) at <strong>99% uptime</strong>.</li>
+                <li>Managed and refined 50+ digital media assets per month with 100% visual brand consistency.</li>
+                <li>Maintained cloud tools and enterprise systems (GoHighLevel), accelerating issue resolution by <strong>25%</strong>.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 2. 2026 -->
+          <article class="role-card open" data-role>
+            <button type="button" class="role-trigger" aria-expanded="true">
+              <div class="role-meta">
+                <span class="role-period">2026</span>
+                <div class="role-titles">
+                  <h3>RiseUp Alumni &amp; Platform Developer</h3>
+                  <p class="role-org">RiseUp with ServiceNow Professionals Program</p>
+                </div>
+              </div>
+              <div class="role-right">
+                <span class="role-highlight">+40% satisfaction</span>
+                <span class="role-chevron" aria-hidden="true">+</span>
+              </div>
+            </button>
+            <div class="role-body">
+              <ul class="role-bullets">
+                <li>Completed intensive 10-week technical training combining instructor-led, on-demand, and hands-on platform labs.</li>
+                <li>Mastered ITSM Fundamentals, ServiceNow Administration Fundamentals, and enterprise implementation patterns.</li>
+                <li>Collaborated in a 6-person team to build a platform-based mobile application, increasing customer satisfaction by <strong>40%</strong>.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 3. 2025 -->
+          <article class="role-card" data-role>
+            <button type="button" class="role-trigger" aria-expanded="false">
+              <div class="role-meta">
+                <span class="role-period">2025</span>
+                <div class="role-titles">
+                  <h3>Operations Lead &amp; Strategic UX</h3>
+                  <p class="role-org">DesignIT Africa</p>
+                </div>
+              </div>
+              <div class="role-right">
+                <span class="role-highlight">1,000+ students</span>
+                <span class="role-chevron" aria-hidden="true">+</span>
+              </div>
+            </button>
+            <div class="role-body">
+              <ul class="role-bullets">
+                <li>Built scalable design systems and delivered 3+ high-fidelity prototypes ahead of schedule.</li>
+                <li>Synthesized program metrics into structured design deliverables, improving user engagement by <strong>20%</strong>.</li>
+                <li>Coordinated program administration, workflows, and technical logistics across regions for <strong>1,000+ active students</strong>.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 4. 2025 -->
+          <article class="role-card" data-role>
+            <button type="button" class="role-trigger" aria-expanded="false">
+              <div class="role-meta">
+                <span class="role-period">2025</span>
+                <div class="role-titles">
+                  <h3>UX &amp; Media Specialist</h3>
+                  <p class="role-org">Enovate NG</p>
+                </div>
+              </div>
+              <div class="role-right">
+                <span class="role-highlight">100% on-time</span>
+                <span class="role-chevron" aria-hidden="true">+</span>
+              </div>
+            </button>
+            <div class="role-body">
+              <ul class="role-bullets">
+                <li>Architected responsive ed-tech platform layouts using Figma, Lunacy, and Adobe XD.</li>
+                <li>Produced 20+ instructional video assets and visual layouts with <strong>100% on-time delivery</strong> for training cohorts.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 5. 2024 -->
+          <article class="role-card" data-role>
+            <button type="button" class="role-trigger" aria-expanded="false">
+              <div class="role-meta">
+                <span class="role-period">2024</span>
+                <div class="role-titles">
+                  <h3>Graduate Technical Intern</h3>
+                  <p class="role-org">TD4PAI IoT Hub</p>
+                </div>
+              </div>
+              <div class="role-right">
+                <span class="role-highlight">40% faster buy-in</span>
+                <span class="role-chevron" aria-hidden="true">+</span>
+              </div>
+            </button>
+            <div class="role-body">
+              <ul class="role-bullets">
+                <li>Led design thinking and technical scoping for 3+ multi-disciplinary IoT solutions.</li>
+                <li>Programmed microcontrollers and PCBs bridging physical hardware sensors with user-facing software interfaces.</li>
+                <li>Designed 5+ high-fidelity POC UIs and interactive mockups, accelerating client buy-in by <strong>40%</strong>.</li>
+                <li>Facilitated resource estimations for teams of 10+ members and managed localized network installations.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 6. 2024 -->
+          <article class="role-card" data-role>
+            <button type="button" class="role-trigger" aria-expanded="false">
+              <div class="role-meta">
+                <span class="role-period">2024</span>
+                <div class="role-titles">
+                  <h3>Network Engineer Intern</h3>
+                  <p class="role-org">University of Ilorin</p>
+                </div>
+              </div>
+              <div class="role-right">
+                <span class="role-highlight">15+ disruptions fixed</span>
+                <span class="role-chevron" aria-hidden="true">+</span>
+              </div>
+            </button>
+            <div class="role-body">
+              <ul class="role-bullets">
+                <li>Constructed conceptual, logical, and physical campus enterprise network designs.</li>
+                <li>Diagnosed and resolved 15+ multi-layered hardware and routing disruptions across campus infrastructure.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         § 04 · CREDENTIALS: Degrees + Filterable Certifications
+         ===================================================== -->
+    <section class="section" id="credentials" aria-label="Education and Certifications">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-num">&sect; 04 &middot; Foundation &amp; Tomes</p>
+            <h2 class="section-title">Education &amp; <em class="serif-accent">Credentials</em></h2>
+          </div>
+        </div>
+
+        <!-- 2 Degrees -->
+        <div class="degrees-grid">
+          <article class="degree-card">
+            <span class="degree-status">Completed 2026</span>
+            <h3>MSc. Digital Transformation</h3>
+            <p class="degree-school">Nexford University</p>
+            <p class="degree-desc">Enterprise digital transformation, cloud systems governance, and technology management.</p>
+          </article>
+
+          <article class="degree-card">
+            <span class="degree-status">Graduated 2023</span>
+            <h3>BSc. Telecommunication Science</h3>
+            <p class="degree-school">University of Ilorin</p>
+            <p class="degree-desc">Communications networks, signal processing, and foundational systems engineering.</p>
+          </article>
+        </div>
+
+        <!-- 12 Certifications with Track Filters -->
+        <div class="certs-block">
+          <div class="certs-header">
+            <h3 class="certs-heading">Certifications &amp; Licenses</h3>
+            <div class="filter-pills" id="certFilters" role="tablist" aria-label="Filter certifications by track">
+              <button type="button" class="pill active" data-track="all" role="tab" aria-selected="true">All <span>12</span></button>
+              <button type="button" class="pill" data-track="servicenow" role="tab" aria-selected="false">ServiceNow <span>4</span></button>
+              <button type="button" class="pill" data-track="cloud-ai" role="tab" aria-selected="false">Cloud &amp; AI <span>4</span></button>
+              <button type="button" class="pill" data-track="agile" role="tab" aria-selected="false">Agile &amp; Leadership <span>4</span></button>
+            </div>
+          </div>
+
+          <div class="certs-grid" id="certsGrid">
+            <!-- Rendered by app.js for instant filtering -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         § 05 · ACTIVE LABS & CONTACT
+         ===================================================== -->
+    <section class="section" id="labs" aria-label="Active Labs and Ventures">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-num">&sect; 05 &middot; Active Labs</p>
+            <h2 class="section-title">Ventures in <em class="serif-accent">Motion</em></h2>
+            <p class="section-sub">Independent experiments carrying the gold thread of purposeful building.</p>
+          </div>
+        </div>
+
+        <div class="labs-grid">
+          <article class="lab-card">
+            <div class="lab-top">
+              <span class="lab-eyebrow">By Xahra // App</span>
+              <span class="lab-pill">Coming Soon</span>
+            </div>
+            <h3>Project Aurora</h3>
+            <p>An exploratory digital application in architecture and early concept modeling — built around an intuitive, human-centered mobile interface.</p>
+            <button type="button" class="lab-link" data-open-project="aurora">Read Concept Note &rarr;</button>
+          </article>
+
+          <article class="lab-card">
+            <div class="lab-top">
+              <span class="lab-eyebrow">By Xahra // Media</span>
+              <span class="lab-pill">Ongoing</span>
+            </div>
+            <h3>Build</h3>
+            <p><em>“One pace at a time.”</em> — A faceless, high-affinity digital media brand sharing honest, quiet, reflective process content for builders in the middle of their journey.</p>
+            <button type="button" class="lab-link" data-open-project="build">Read Manifesto &rarr;</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="section contact-section" id="contact" aria-label="Contact">
+      <div class="container">
+        <div class="contact-card">
+          <p class="section-num">Let’s Collaborate</p>
+          <h2 class="contact-title">
+            Ready to architect something <em class="serif-accent">quietly powerful</em>?
+          </h2>
+          <p class="contact-sub">
+            Whether you need ServiceNow &amp; cloud architecture, intelligent AI automation workflows, or strategic UX governance, I’m open to high-impact roles and advisory collaborations.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:fatimahismaila12@gmail.com" class="btn btn-gold">
+              fatimahismaila12@gmail.com <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="https://www.linkedin.com/in/fatimah-ismaila/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn</a>
+            <a href="https://x.com/Xahra_07" target="_blank" rel="noopener noreferrer" class="btn btn-outline">X (Twitter)</a>
+            <a href="https://github.com/Xahra-07" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Fatimah Ismaila (Xahra). All rights reserved. <em>One pace at a time.</em></p>
+      <p class="colophon">Printed &amp; bound digitally. No pixels were pushed in the making of this consulting brand.</p>
+    </div>
+  </footer>
+
+  <!-- =====================================================
+       EDITORIAL DETAIL SHEET (Warm Paper Reveal)
+       ===================================================== -->
+  <div class="sheet-backdrop" id="sheetBackdrop" hidden aria-hidden="true"></div>
+  <aside class="detail-sheet" id="detailSheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+    <div class="sheet-topbar">
+      <button type="button" class="sheet-close" id="sheetClose" aria-label="Close detail sheet">
+        <span>&larr;</span> Close
       </button>
-    </nav>
-
-    <!-- Mobile Popup Modal Menu (Modern Material Maximalist Overlay) -->
-    <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
-    <div class="mobile-popup-card" id="mobilePopupCard">
-      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 16px;">
-        <img src="logo-dark.png" alt="Xahra Logo" style="height: 30px; width: auto;">
-        <button id="closeMobileMenu" style="background: none; border: none; color: var(--gold-bright); font-size: 24px; cursor: pointer; padding: 4px 8px;">✕</button>
-      </div>
-      <ul class="mobile-links">
-        <li><a href="#about" class="mobile-link-item"><span>About</span><span class="arr">→</span></a></li>
-        <li><a href="#disciplines" class="mobile-link-item"><span>What I Do</span><span class="arr">→</span></a></li>
-        <li><a href="#projects" class="mobile-link-item"><span>Projects</span><span class="arr">→</span></a></li>
-        <li><a href="#experience" class="mobile-link-item"><span>Experience</span><span class="arr">→</span></a></li>
-        <li><a href="#credentials" class="mobile-link-item"><span>Education</span><span class="arr">→</span></a></li>
-      </ul>
-      <a href="mailto:fatimahismaila12@gmail.com" class="btn-contact" style="justify-content: center; padding: 14px; font-size: 15px;">
-        <span>Get in Touch Directly</span>
-        <span>→</span>
-      </a>
+      <span class="sheet-brand">XAHRA &mdash; EDITION SHEET</span>
     </div>
 
-    <!-- Hero Section -->
-    <section class="hero" id="about">
-      <div>
-        <div class="hero-eyebrow">Systems Engineer &amp; Strategic UX Consultant</div>
-        <h1 class="hero-title display-font">
-          I build the <span class="gold-foil">function</span><br>and shape the <span class="gold-foil">feel</span>.
-        </h1>
-        <p class="hero-summary">
-          Results-driven technology professional with extensive experience bridging the gap between intelligent automation workflows, IT service management, and user-centric design systems. Proven ability to lead cross-functional technical teams, drive AI tool adoption for business operations, and engineer scalable multi-disciplinary IoT and cloud solutions.
-        </p>
-        
-        <div class="hero-actions">
-          <a href="#projects" class="btn-contact" style="padding: 12px 26px; font-size: 14px;">View Projects</a>
-          <a href="#experience" class="btn-outline">Professional Experience →</a>
+    <div class="sheet-grid">
+      <div class="sheet-content">
+        <p class="sheet-eyebrow" id="sheetEyebrow"></p>
+        <h2 class="sheet-title" id="sheetTitle"></h2>
+        <p class="sheet-meta" id="sheetMeta"></p>
+        <p class="sheet-lead" id="sheetLead"></p>
+
+        <div class="sheet-sections">
+          <div>
+            <h4>The Challenge &amp; Scope</h4>
+            <p id="sheetProblem"></p>
+          </div>
+          <div>
+            <h4>Architecture &amp; Outcomes</h4>
+            <ul class="sheet-outcomes" id="sheetOutcomes"></ul>
+          </div>
         </div>
 
-        <div class="hero-metrics">
-          <div>
-            <div class="metric-val">30%</div>
-            <div class="metric-label">Workload Reduction</div>
-          </div>
-          <div>
-            <div class="metric-val">40%</div>
-            <div class="metric-label">Buy-In Acceleration</div>
-          </div>
-          <div>
-            <div class="metric-val">99%</div>
-            <div class="metric-label">Platform Uptime</div>
-          </div>
-        </div>
+        <div class="sheet-tags" id="sheetTags"></div>
+
+        <div class="sheet-footer-actions" id="sheetActions"></div>
       </div>
 
-      <!-- ULTRA WIDE-SPREAD BOOK-CARD HYBRID HERO STACK -->
-      <div class="deck-viewport">
-        <!-- Volume 1: Cloud & Systems -->
-        <div class="book-card card-systems">
-          <div class="card-top">
-            <span class="card-category">VOL. I // UNDER THE HOOD</span>
-            <div class="card-seal">GCP</div>
-          </div>
-          <div>
-            <span class="volume-annotation">/* The heavy lifting */</span>
-            <h3 class="card-title display-font">Cloud &amp; DevOps</h3>
-            <p class="card-meta">
-              Google Cloud Associate Cloud Engineer infrastructure, containerized Docker workflows, Linux administration, and network routing integrity.
-            </p>
-            <div class="card-tags">
-              <span class="card-mini-tag">Google Cloud (ACE)</span>
-              <span class="card-mini-tag">Docker</span>
-              <span class="card-mini-tag">Linux</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Volume 2: ServiceNow Architecture -->
-        <div class="book-card card-servicenow">
-          <div class="card-top">
-            <span class="card-category">VOL. II // ENTERPRISE BACKBONE</span>
-            <div class="card-seal">NOW</div>
-          </div>
-          <div>
-            <span class="volume-annotation">/* Where chaos gets tamed */</span>
-            <h3 class="card-title display-font">ServiceNow Platform</h3>
-            <p class="card-meta">
-              ServiceNow CIS-Device Federation (CMDB &amp; CSDM), CSA &amp; CAD (In View), Flow Designer automations, Business Rules, and ITSM.
-            </p>
-            <div class="card-tags">
-              <span class="card-mini-tag">CIS-DF</span>
-              <span class="card-mini-tag">Flow Designer</span>
-              <span class="card-mini-tag">Business Rules</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Volume 3: Strategic UX Consulting (Front) -->
-        <div class="book-card card-ux">
-          <div class="card-top">
-            <span class="card-category" style="color: #000424;">VOL. III // HUMAN FACTOR</span>
-            <div class="card-seal" style="background: rgba(0,0,0,0.15); color: #000424; border-color: rgba(0,0,0,0.25);">UX</div>
-          </div>
-          <div>
-            <span class="volume-annotation" style="color: rgba(0, 4, 36, 0.75);">/* How it actually feels */</span>
-            <h3 class="card-title display-font" style="color: #000424;">UX Consultant</h3>
-            <p class="card-meta" style="color: rgba(0,4,36,0.88);">
-              Advising on high-level user journeys, information architecture, and design governance frameworks without hands-on pixel pushing.
-            </p>
-            <div class="card-tags">
-              <span class="card-mini-tag" style="background: rgba(0,0,0,0.15); color: #000424;">Information Architecture</span>
-              <span class="card-mini-tag" style="background: rgba(0,0,0,0.15); color: #000424;">User Journeys</span>
-            </div>
-          </div>
+      <div class="sheet-visual">
+        <div class="sheet-cover-preview" id="sheetCoverPreview">
+          <!-- Styled miniature hardcover preview rendered dynamically -->
         </div>
       </div>
-    </section>
-
-    <!-- Core Skills: Bookshelf Volumes with Ribbon Bookmarks & Proper Badge Spacing -->
-    <section class="section" id="disciplines">
-      <div class="section-header">
-        <div>
-          <div class="section-tag">§ 01 · EXPERTISE &amp; VOLUMES</div>
-          <h2 class="section-title display-font">Core Skills &amp; Capabilities</h2>
-        </div>
-        <p style="color: var(--text-dim); font-size: 14px; max-width: 440px;">
-          Balancing technical infrastructure and human intuition across systems engineering, automation, and user experience.
-        </p>
-      </div>
-
-      <div class="book-shelf-grid">
-        <!-- Volume 1 -->
-        <div class="book-volume-card">
-          <div class="ribbon-bookmark"></div>
-          <div>
-            <span class="card-badge-pill">INFRASTRUCTURE</span>
-            <h3 class="display-font">Cloud &amp; DevOps</h3>
-            <p>
-              Provisioning high-availability infrastructure and containerized pipelines across Google Cloud, Azure, and Linux systems with strict network reliability.
-            </p>
-          </div>
-          <div class="pills-row">
-            <span class="pill">Google Cloud (ACE)</span>
-            <span class="pill">Docker</span>
-            <span class="pill">Linux</span>
-            <span class="pill">Network Engineering</span>
-          </div>
-        </div>
-
-        <!-- Volume 2 -->
-        <div class="book-volume-card">
-          <div class="ribbon-bookmark"></div>
-          <div>
-            <span class="card-badge-pill">ITSM &amp; ARCHITECTURE</span>
-            <h3 class="display-font">ServiceNow Administration</h3>
-            <p>
-              Mapping multi-tier workflows using Flow Designer, implementing Business Rules, and managing CMDB &amp; CSDM structures for seamless operations.
-            </p>
-          </div>
-          <div class="pills-row">
-            <span class="pill">CIS-DF (CMDB &amp; CSDM)</span>
-            <span class="pill">CSA &amp; CAD</span>
-            <span class="pill">Flow Designer</span>
-            <span class="pill">Business Rules</span>
-          </div>
-        </div>
-
-        <!-- Volume 3 -->
-        <div class="book-volume-card">
-          <div class="ribbon-bookmark"></div>
-          <div>
-            <span class="card-badge-pill">ADVISORY</span>
-            <h3 class="display-font">Strategic UX Consulting</h3>
-            <p>
-              Advising on end-to-end user journeys, information architecture schemas, and overarching design governance to eliminate friction across digital platforms.
-            </p>
-          </div>
-          <div class="pills-row">
-            <span class="pill">Information Architecture</span>
-            <span class="pill">Design Governance</span>
-            <span class="pill">Systems Thinking</span>
-            <span class="pill">Interaction Design</span>
-          </div>
-        </div>
-
-        <!-- Volume 4 -->
-        <div class="book-volume-card">
-          <div class="ribbon-bookmark"></div>
-          <div>
-            <span class="card-badge-pill">AUTOMATION</span>
-            <h3 class="display-font">Intelligent Workflows</h3>
-            <p>
-              Engineering custom process automation workflows and deploying automated n8n agentic pipelines that reduce manual workloads by 30%.
-            </p>
-          </div>
-          <div class="pills-row">
-            <span class="pill">n8n Orchestration</span>
-            <span class="pill">Process Automation</span>
-            <span class="pill">API Integrations</span>
-          </div>
-        </div>
-
-        <!-- Volume 5 -->
-        <div class="book-volume-card">
-          <div class="ribbon-bookmark"></div>
-          <div>
-            <span class="card-badge-pill">AI ENABLEMENT</span>
-            <h3 class="display-font">AI Tool Adoption</h3>
-            <p>
-              Leading corporate AI adoption initiatives, designing practical documentation and hands-on training to transition non-technical staff into daily AI users.
-            </p>
-          </div>
-          <div class="pills-row">
-            <span class="pill">AI Adoption</span>
-            <span class="pill">Claude &amp; ChatGPT</span>
-            <span class="pill">Euka</span>
-            <span class="pill">Staff Enablement</span>
-          </div>
-        </div>
-
-        <!-- Volume 6 -->
-        <div class="book-volume-card">
-          <div class="ribbon-bookmark"></div>
-          <div>
-            <span class="card-badge-pill">EMBEDDED HARDWARE</span>
-            <h3 class="display-font">IoT &amp; Hardware Scoping</h3>
-            <p>
-              Programmed microcontrollers and printed circuit boards (PCBs), bridging the gap between physical hardware capabilities and user-centric software interfaces.
-            </p>
-          </div>
-          <div class="pills-row">
-            <span class="pill">PCB Programming</span>
-            <span class="pill">Microcontrollers</span>
-            <span class="pill">IoT Solutions</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Technical Projects (Volume Editions) -->
-    <section class="section" id="projects">
-      <div class="section-header">
-        <div>
-          <div class="section-tag">§ 02 · BLUEPRINTS &amp; EDITIONS</div>
-          <h2 class="section-title display-font">Featured Projects</h2>
-        </div>
-        <p style="color: var(--text-dim); font-size: 14px; max-width: 440px;">
-          Key initiatives across ServiceNow application engineering, AI workshops, and IoT systems.
-        </p>
-      </div>
-
-      <div class="featured-grid">
-        <!-- Campus Check Volume -->
-        <div class="featured-volume">
-          <div class="ribbon-bookmark" style="right: 36px;"></div>
-          <div>
-            <span class="card-badge-pill">SERVICENOW APPLICATION</span>
-            <h3 class="display-font" style="font-size: 30px; margin-bottom: 14px;">Campus Check (ServiceNow Application)</h3>
-            <p style="color: var(--text-muted); font-size: 15px; margin-bottom: 20px; line-height: 1.65;">
-              Designed and engineered an end-to-end ServiceNow application for centralized university campus issue reporting, mapping multi-tier workflows using Flow Designer and Business Rules to automate issue creation, investigation, and resolution.
-            </p>
-          </div>
-          <div class="pills-row">
-            <span class="pill">ServiceNow Studio</span>
-            <span class="pill">Flow Designer</span>
-            <span class="pill">Business Rules</span>
-            <span class="pill">Issue Automation</span>
-          </div>
-        </div>
-
-        <!-- AI Workshop Volume -->
-        <div class="book-volume-card" style="justify-content: space-between;">
-          <div class="ribbon-bookmark"></div>
-          <div>
-            <span class="card-badge-pill">WORKSHOP FACILITATION</span>
-            <h3 class="display-font" style="font-size: 24px;">Building Products with AI</h3>
-            <p>
-              Designed, structured, and delivered a practical technical workshop for DesignIT Africa teaching cross-functional participants how to architect and deploy AI agents using n8n orchestration.
-            </p>
-          </div>
-          <div class="pills-row">
-            <span class="pill">n8n</span>
-            <span class="pill">AI Agents</span>
-            <span class="pill">Technical Training</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Additional Volumes -->
-      <div class="book-shelf-grid">
-        <div class="book-volume-card">
-          <div class="ribbon-bookmark"></div>
-          <div>
-            <span class="card-badge-pill">TETFAIR4 FELLOW</span>
-            <h3 class="display-font">Smart Greenhouse Monitor</h3>
-            <p>
-              Architected and developed an end-to-end smart agricultural system combining hardware IoT sensors with custom data analysis models to optimize environmental greenhouse conditions at Innov8 Hub.
-            </p>
-          </div>
-          <div class="pills-row">
-            <span class="pill">IoT Sensors</span>
-            <span class="pill">Data Analysis</span>
-            <span class="pill">Innov8 Hub</span>
-          </div>
-        </div>
-
-        <div class="book-volume-card">
-          <div class="ribbon-bookmark"></div>
-          <div>
-            <span class="card-badge-pill">PRODUCT PLATFORMS</span>
-            <h3 class="display-font">QTies App &amp; e-novate.ng</h3>
-            <p>
-              Conceptualized and designed the user experience and user interface layouts for both a community-driven mobile social platform and an ed-tech platform delivering skills training tracks.
-            </p>
-          </div>
-          <div class="pills-row">
-            <span class="pill">UX Architecture</span>
-            <span class="pill">User Journeys</span>
-            <span class="pill">Ed-Tech</span>
-          </div>
-        </div>
-
-        <div class="book-volume-card">
-          <div class="ribbon-bookmark"></div>
-          <div>
-            <span class="card-badge-pill">ACADEMIC PUBLICATION</span>
-            <h3 class="display-font">Internet Governance Review</h3>
-            <p>
-              Academic co-author of a published peer-reviewed systematic review analyzing global internet infrastructure models, governance standards, and operational policies (Published Dec 2021).
-            </p>
-          </div>
-          <div class="pills-row">
-            <span class="pill">Systematic Review</span>
-            <span class="pill">Telecommunications</span>
-            <span class="pill">Dec 2021</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Professional Experience Timeline (Chronicles) -->
-    <section class="section" id="experience">
-      <div class="section-header">
-        <div>
-          <div class="section-tag">§ 03 · CHRONICLES &amp; IMPACT</div>
-          <h2 class="section-title display-font">Professional Experience</h2>
-        </div>
-        <p style="color: var(--text-dim); font-size: 14px; max-width: 440px;">
-          Demonstrated technical leadership across IT administration, platform development, and technical operations.
-        </p>
-      </div>
-
-      <div class="experience-stack">
-        <!-- Sha's Organic Skincare -->
-        <div class="folio-card">
-          <div class="exp-header">
-            <div>
-              <h3 class="exp-role display-font">IT Administrator</h3>
-              <span class="exp-company">Sha's Organic Skincare and MedSpa</span>
-            </div>
-            <span class="exp-period">Active // Present</span>
-          </div>
-          <ul class="exp-bullets">
-            <li>Engineered and deployed 5+ custom process automation workflows across departments, reducing manual workloads by 30% and significantly increasing cross-functional operational efficiency.</li>
-            <li>Spearheaded AI tool adoption initiatives by designing and executing hands-on technical training sessions for 15+ non-technical staff members, successfully transitioning them into daily AI users.</li>
-            <li>Configured and maintained organizational access to 3+ advanced AI orchestration platforms (Claude, ChatGPT, Euka), ensuring 99% uptime and streamlined daily operations.</li>
-            <li>Managed and refined 50+ digital media assets per month, enforcing strict branded content structures to ensure 100% visual consistency across all active marketing channels.</li>
-            <li>Maintained cross-platform service availability across cloud tools and enterprise systems like GoHighLevel, accelerating infrastructure issue resolution times by 25%.</li>
-          </ul>
-        </div>
-
-        <!-- RiseUp with ServiceNow -->
-        <div class="folio-card">
-          <div class="exp-header">
-            <div>
-              <h3 class="exp-role display-font">RiseUp Alumni &amp; Platform Developer</h3>
-              <span class="exp-company">RiseUp with ServiceNow Professionals Program</span>
-            </div>
-            <span class="exp-period">2026</span>
-          </div>
-          <ul class="exp-bullets">
-            <li>Successfully completed a 10-week technical training program consisting of instructor-led sessions, on-demand learning, and hands-on exercises.</li>
-            <li>Completed coursework in IT Service Management Fundamentals (ITSM), ServiceNow Fundamentals, and Implementation.</li>
-            <li>Collaborated with a team of 6 to build a platform-based mobile application, designing and developing solutions that increased customer satisfaction by 40%.</li>
-          </ul>
-        </div>
-
-        <!-- TD4PAI IoT Hub -->
-        <div class="folio-card">
-          <div class="exp-header">
-            <div>
-              <h3 class="exp-role display-font">Graduate Technical Intern</h3>
-              <span class="exp-company">TD4PAI IoT Hub</span>
-            </div>
-            <span class="exp-period">2024</span>
-          </div>
-          <ul class="exp-bullets">
-            <li>Led design thinking and technical planning initiatives for a hardware-focused technology hub, driving the ideation and development of 3+ multi-disciplinary IoT solutions.</li>
-            <li>Programmed microcontrollers and printed circuit boards (PCBs), effectively bridging the gap between hardware capabilities and user-centric software interfaces.</li>
-            <li>Designed 5+ high-fidelity proof-of-concept user interfaces and interactive mockups, accelerating technical product buy-in from prospective clients by 40%.</li>
-            <li>Facilitated precise project resource estimations and technical scoping metrics, balancing resource allocations for cross-functional hardware and software engineering teams of 10+ members.</li>
-            <li>Managed technical installation, deployment pipelines, and active maintenance profiles for localized network facilities.</li>
-          </ul>
-        </div>
-
-        <!-- DesignIT Africa -->
-        <div class="folio-card">
-          <div class="exp-header">
-            <div>
-              <h3 class="exp-role display-font">Operations Lead &amp; Strategic UX</h3>
-              <span class="exp-company">DesignIT Africa</span>
-            </div>
-            <span class="exp-period">2025</span>
-          </div>
-          <ul class="exp-bullets">
-            <li>Translated core brand visions into polished digital interface layouts and comprehensive design systems, delivering 3+ high-fidelity prototypes ahead of schedule.</li>
-            <li>Collaborated with product managers and team leads to synthesize program metrics, translating complex requirements into structured design deliverables that improved user engagement by 20%.</li>
-            <li>Assisted in coordinating program administration, operational workflows, and technical logistics across multiple regions for over 1,000 active students.</li>
-          </ul>
-        </div>
-
-        <!-- Enovate NG -->
-        <div class="folio-card">
-          <div class="exp-header">
-            <div>
-              <h3 class="exp-role display-font">UX &amp; Media Specialist</h3>
-              <span class="exp-company">Enovate NG</span>
-            </div>
-            <span class="exp-period">2025</span>
-          </div>
-          <ul class="exp-bullets">
-            <li>Leveraged advanced design ecosystems (Figma, Lunacy, Adobe XD) to build platform layouts, enhancing overall brand identity and user experience.</li>
-            <li>Produced 20+ video assets and visual layouts, aligning user flows with strict product launch timelines and ensuring 100% on-time delivery for training programs.</li>
-          </ul>
-        </div>
-
-        <!-- University of Ilorin -->
-        <div class="folio-card">
-          <div class="exp-header">
-            <div>
-              <h3 class="exp-role display-font">Network Engineer Intern</h3>
-              <span class="exp-company">University of Ilorin</span>
-            </div>
-            <span class="exp-period">2024</span>
-          </div>
-          <ul class="exp-bullets">
-            <li>Constructed and mapped conceptual, logical, and physical enterprise network designs, successfully matching rigid architectural capacity constraints for campus-wide infrastructure.</li>
-            <li>Administered active localized network hardware, diagnosing and resolving 15+ multi-layered system disruptions across combined hardware and communications routing protocols to minimize network downtime.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Active Labs: Sabi & Build -->
-    <section class="section" id="products">
-      <div class="section-header">
-        <div>
-          <div class="section-tag">§ 04 · ACTIVE LABS</div>
-          <h2 class="section-title display-font">Products in Development</h2>
-        </div>
-        <p style="color: var(--text-dim); font-size: 14px; max-width: 440px;">
-          Ventures carrying the gold thread of purposeful building.
-        </p>
-      </div>
-
-      <div class="labs-grid">
-        <div class="lab-volume">
-          <div class="lab-tag">BY XAHRA // APP</div>
-          <h3 class="lab-title display-font">Project Aurora</h3>
-          <div class="lab-slogan">Coming soon.</div>
-          <p class="lab-desc">
-            An exploratory digital application currently in architecture and early concept modeling. Currently being designed with an intuitive, human-centered mobile interface.
-          </p>
-        </div>
-
-        <div class="lab-volume">
-          <div class="lab-tag">BY XAHRA // MEDIA</div>
-          <h3 class="lab-title display-font">Build</h3>
-          <div class="lab-slogan">One pace at a time.</div>
-          <p class="lab-desc">
-            A faceless, high-affinity inspirational digital media brand sharing honest, quiet, and reflective process content about creating something from nothing. Specially made for builders in the middle of their journey.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Academic Base & Certifications -->
-    <section class="section" id="credentials">
-      <div class="section-header">
-        <div>
-          <div class="section-tag">§ 05 · FOUNDATION &amp; TOMES</div>
-          <h2 class="section-title display-font">Education &amp; Certifications</h2>
-        </div>
-        <p style="color: var(--text-dim); font-size: 14px; max-width: 440px;">
-          Academic degrees and industry certifications verifying cloud, ServiceNow, and technical leadership.
-        </p>
-      </div>
-
-      <!-- Degrees Row: Master's completed -->
-      <div class="featured-grid" style="margin-bottom: 24px;">
-        <div class="book-volume-card">
-          <div class="ribbon-bookmark"></div>
-          <span class="card-badge-pill">COMPLETED 2026</span>
-          <h3 class="display-font">MSc. Digital Transformation</h3>
-          <p style="font-weight: 600; color: var(--gold-bright);">Nexford University · 2026</p>
-          <p style="font-size: 13.5px; color: var(--text-muted); margin-bottom: 0;">
-            Advanced postgraduate training in enterprise digital transformation, cloud systems governance, and technology management.
-          </p>
-        </div>
-        <div class="book-volume-card">
-          <div class="ribbon-bookmark"></div>
-          <span class="card-badge-pill">GRADUATED 2023</span>
-          <h3 class="display-font">BSc. Telecommunication Science</h3>
-          <p style="font-weight: 600; color: var(--gold-bright);">University of Ilorin · 2023</p>
-          <p style="font-size: 13.5px; color: var(--text-muted); margin-bottom: 0;">
-            Comprehensive foundational degree in communications networks, signal processing, and systems engineering.
-          </p>
-        </div>
-      </div>
-
-      <!-- Certifications Matrix -->
-      <div class="creds-grid">
-        <div class="cred-tome">
-          <div class="cred-title">ServiceNow CIS-DF (CMDB &amp; CSDM)</div>
-          <div class="cred-issuer">ServiceNow · Aug 2026</div>
-        </div>
-        <div class="cred-tome">
-          <div class="cred-title">Google Cloud Associate Cloud Engineer (ACE)</div>
-          <div class="cred-issuer">Google Cloud · Aug 2026</div>
-        </div>
-        <div class="cred-tome">
-          <div class="cred-title">ServiceNow CSA (In View)</div>
-          <div class="cred-issuer">ServiceNow</div>
-        </div>
-        <div class="cred-tome">
-          <div class="cred-title">ServiceNow CAD (In View)</div>
-          <div class="cred-issuer">ServiceNow</div>
-        </div>
-        <div class="cred-tome">
-          <div class="cred-title">No-Code Machine Learning Certification</div>
-          <div class="cred-issuer">3MTT Nigeria · 2026</div>
-        </div>
-        <div class="cred-tome">
-          <div class="cred-title">ServiceNow IT Leadership Certificate</div>
-          <div class="cred-issuer">ServiceNow / LinkedIn · May 2026</div>
-        </div>
-        <div class="cred-tome">
-          <div class="cred-title">Atlassian Agile Project Management</div>
-          <div class="cred-issuer">Atlassian / LinkedIn · Jan 2026</div>
-        </div>
-        <div class="cred-tome">
-          <div class="cred-title">PMI Agile Foundations</div>
-          <div class="cred-issuer">PMI Certification · Dec 2025</div>
-        </div>
-        <div class="cred-tome">
-          <div class="cred-title">Microsoft Azure AI Fundamentals</div>
-          <div class="cred-issuer">Microsoft Learn · Dec 2023</div>
-        </div>
-        <div class="cred-tome">
-          <div class="cred-title">Power BI Learning Track (7 Certifications)</div>
-          <div class="cred-issuer">Microsoft Learn</div>
-        </div>
-        <div class="cred-tome">
-          <div class="cred-title">Essential Digital Skills for Women &amp; Youth</div>
-          <div class="cred-issuer">UNITAR (United Nations) · 2024</div>
-        </div>
-        <div class="cred-tome">
-          <div class="cred-title">Citizenship and Leadership Training</div>
-          <div class="cred-issuer">Federal Ministry of Youth Development · 2015</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Consultation / Contact Banner -->
-    <div class="cta-banner">
-      <div class="hero-eyebrow" style="margin-bottom: 14px; background: rgba(0,0,0,0.25); border-color: rgba(255,255,255,0.3); color: #FFFFFF;">
-        LET'S CONNECT
-      </div>
-      <h2 class="display-font">I build the function and shape the feel.</h2>
-      <p>
-        Whether you want to automate business workflows, architect ServiceNow and cloud solutions, or consult on strategic UX frameworks, I'm always open to new projects and collaborations.
-      </p>
-      <a href="mailto:fatimahismaila12@gmail.com" class="btn-cta-white">Reach Out Directly →</a>
     </div>
+  </aside>
 
-    <!-- Footer -->
-    <footer>
-      <div class="footer-links">
-        <a href="https://www.linkedin.com/in/fatimah-ismaila/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://x.com/Xahra_07" target="_blank" rel="noopener">X (Twitter)</a>
-        <a href="mailto:fatimahismaila12@gmail.com">Email</a>
-      </div>
-      <p style="margin-bottom: 6px;">&copy; 2026 Fatimah Ismaila (Xahra). All rights reserved. One pace at a time.</p>
-      <p style="font-size: 11px; opacity: 0.55; font-style: italic;">Printed &amp; bound digitally with modern material maximalism. No pixels were pushed in the making of this consulting brand.</p>
-    </footer>
-
-  <!-- Mobile Navigation Interaction Script -->
-  <script>
-    const mobileNavToggle = document.getElementById('mobileNavToggle');
-    const mobileMenuOverlay = document.getElementById('mobileMenuOverlay');
-    const mobilePopupCard = document.getElementById('mobilePopupCard');
-    const closeMobileMenu = document.getElementById('closeMobileMenu');
-    const mobileLinkItems = document.querySelectorAll('.mobile-link-item');
-
-    function openMobileMenu() {
-      mobileMenuOverlay.classList.add('active');
-      mobilePopupCard.classList.add('active');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeMobileMenuFunc() {
-      mobileMenuOverlay.classList.remove('active');
-      mobilePopupCard.classList.remove('active');
-      document.body.style.overflow = '';
-    }
-
-    if (mobileNavToggle) {
-      mobileNavToggle.addEventListener('click', openMobileMenu);
-    }
-    if (closeMobileMenu) {
-      closeMobileMenu.addEventListener('click', closeMobileMenuFunc);
-    }
-    if (mobileMenuOverlay) {
-      mobileMenuOverlay.addEventListener('click', closeMobileMenuFunc);
-    }
-    mobileLinkItems.forEach(link => {
-      link.addEventListener('click', closeMobileMenuFunc);
-    });
-  </script>
+  <script src="./redesign.js"></script>
 </body>
 </html>
